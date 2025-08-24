@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "headline": "Scale Your Talent & Payroll with Confidence",
+    "subhead": "Two decades of delivery, ISO-certified compliance, and AI-powered sourcing—helping enterprises build, manage, and optimize global workforces.",
+    "primary_cta": "Get a Demo",
+    "secondary_cta": "Talk to an Expert",
+    "trust_badges": ["ISO 9001:2015", "ISO 14001:2015", "BS OHSAS 45001:2018", "SC-CSR Compliant"],
+    "trusted_by": "1000+ enterprises"
+  },
+  "services": [
+    {
+      "title": "Contract & Permanent Staffing",
+      "desc": "Access top-tier technical talent through cost-transparent models.",
+      "icon": "Users"
+    },
+    {
+      "title": "Recruitment Process Outsourcing",
+      "desc": "Streamline hiring with end-to-end recruitment automation.",
+      "icon": "Repeat"
+    },
+    {
+      "title": "Master Supplier Program (MSP)",
+      "desc": "Consolidate vendor management and scale globally with a proven MSP model.",
+      "icon": "Network"
+    },
+    {
+      "title": "Payroll Services",
+      "desc": "Automated, compliant payroll for contractual workforces with 100% SLA adherence.",
+      "icon": "Banknote"
+    },
+    {
+      "title": "Market Intelligence / Analytics",
+      "desc": "Data-driven insights on talent availability and compensation benchmarks.",
+      "icon": "BarChart"
+    },
+    {
+      "title": "Compliance & Quality Assurance",
+      "desc": "Embedded compliance specialists and multi-layered screening to ensure authenticity.",
+      "icon": "ShieldCheck"
+    }
+  ],
+  "process": [
+    {
+      "step": "1. Discover & Align",
+      "desc": "Dedicated Key Account Manager maps needs and structures programs.",
+      "icon": "Search"
+    },
+    {
+      "step": "2. Source & Screen",
+      "desc": "AI-powered initial screening + expert technical panels + fraud filtration.",
+      "icon": "Filter"
+    },
+    {
+      "step": "3. Deploy & Manage",
+      "desc": "Onboarded talent with payroll, compliance, and performance oversight through centralized operations.",
+      "icon": "Rocket"
+    },
+    {
+      "step": "4. Optimize & Scale",
+      "desc": "Continuous partner performance feedback, right-to-hire flexibility, and pool analytics.",
+      "icon": "TrendingUp"
+    }
+  ],
+  "metrics": {
+    "cost_reduction": { "value": 50, "label": "%+ cost reduction on staffing and payroll" },
+    "sla": { "value": 100, "label": "% SLA adherence on compliance & salary disbursements" },
+    "partners": { "value": 400, "label": "+ partners managed globally" }
+  },
+  "testimonials": [
+    {
+      "name": "Client A",
+      "role": "VP of Talent, Fortune 500 Tech",
+      "quote": "Their platform gave us predictable global hiring and compliance, which was a game-changer for our expansion strategy.",
+      "photo": null
+    },
+    {
+      "name": "Client B",
+      "role": "Head of Operations, Global SaaS Co.",
+      "quote": "Source One reduced our staffing costs while improving quality. Their MSP model is incredibly efficient.",
+      "photo": null
+    },
+    {
+      "name": "Client C",
+      "role": "Director of Engineering",
+      "quote": "The quality of candidates and the speed of their process is unmatched. The compliance layer gives us total peace of mind.",
+      "photo": null
+    }
+  ],
+  "differentiators": [
+    "AI-powered candidate relevance scoring",
+    "Dedicated key account & delivery teams",
+    "Master Supplier Program with ethical compliance",
+    "Right-to-hire flexibility after 3 months",
+    "Scalable global execution with partner performance monitoring"
+  ],
+  "footer": {
+    "links": ["Services", "Case Studies", "About", "Compliance", "Careers"],
+    "social": ["Linkedin", "Twitter", "Facebook"],
+    "certifications": ["ISO 9001", "ISO 14001", "SC-CSR"]
+  }
+}
