@@ -1,7 +1,7 @@
 {
   "hero": {
     "headline": "Scale Your Talent & Payroll with Confidence",
-    "subhead": "Two decades of delivery, ISO-certified compliance, and AI-powered sourcing—helping enterprises build, manage, and optimize global workforces.",
+    "subhead": "Two decades of delivery excellence, ISO-certified compliance, and AI-powered sourcing—helping enterprises build, manage, and optimize global workforces with over 2000 professionals and 300+ specialized recruiters.",
     "primary_cta": "Get a Demo",
     "secondary_cta": "Talk to an Expert",
     "trust_badges": ["ISO 9001:2015", "ISO 14001:2015", "BS OHSAS 45001:2018", "SC-CSR Compliant"],
@@ -10,88 +10,92 @@
   "services": [
     {
       "title": "Contract & Permanent Staffing",
-      "desc": "Access top-tier technical talent through cost-transparent models.",
+      "desc": "Access top-tier technical talent through cost-transparent models with up to 50% cost reduction and India's leading IT contract staffing brand.",
       "icon": "Users"
     },
     {
       "title": "Recruitment Process Outsourcing",
-      "desc": "Streamline hiring with end-to-end recruitment automation.",
+      "desc": "Streamline hiring with end-to-end recruitment automation powered by machine learning and our pool of 300+ specialized recruiters.",
       "icon": "Repeat"
     },
     {
       "title": "Master Supplier Program (MSP)",
-      "desc": "Consolidate vendor management and scale globally with a proven MSP model.",
+      "desc": "Consolidate vendor management and scale globally with our proven MSP model managing over 400 partners with robust compliance.",
       "icon": "Network"
     },
     {
       "title": "Payroll Services",
-      "desc": "Automated, compliant payroll for contractual workforces with 100% SLA adherence.",
+      "desc": "Low-cost payroll management services with 100% SLA adherence on contracts, compliance, and salary disbursements.",
       "icon": "Banknote"
     },
     {
       "title": "Market Intelligence / Analytics",
-      "desc": "Data-driven insights on talent availability and compensation benchmarks.",
+      "desc": "Pool analytics tools providing authentic market intelligence on location, skill levels, and talent availability for strategic planning.",
       "icon": "BarChart"
     },
     {
       "title": "Compliance & Quality Assurance",
-      "desc": "Embedded compliance specialists and multi-layered screening to ensure authenticity.",
+      "desc": "100% Supply Chain Corporate Social Responsibility (SC-CSR) compliant with in-house capabilities to filter fake credentials.",
       "icon": "ShieldCheck"
     }
   ],
   "process": [
     {
-      "step": "1. Discover & Align",
-      "desc": "Dedicated Key Account Manager maps needs and structures programs.",
+      "step": "1. Account Team Setup",
+      "desc": "Dedicated Key Account Manager, Delivery Manager, and specialized Delivery Leads aligned to your technology stack for exclusive customer management.",
+      "icon": "Users"
+    },
+    {
+      "step": "2. AI-Powered Sourcing",
+      "desc": "Machine learning-based recruiting tool delivers top 5 resumes with JD-based scoring, supported by technical panels and robust screening.",
       "icon": "Search"
     },
     {
-      "step": "2. Source & Screen",
-      "desc": "AI-powered initial screening + expert technical panels + fraud filtration.",
+      "step": "3. Quality Screening",
+      "desc": "Multi-layer screening with technical evaluations, fake filtration, documentation checks, and compliance verification to ensure quality.",
       "icon": "Filter"
     },
     {
-      "step": "3. Deploy & Manage",
-      "desc": "Onboarded talent with payroll, compliance, and performance oversight through centralized operations.",
+      "step": "4. Deployment & Management",
+      "desc": "Seamless onboarding with payroll management, performance monitoring, and Right-to-Hire flexibility after 3 months.",
       "icon": "Rocket"
-    },
-    {
-      "step": "4. Optimize & Scale",
-      "desc": "Continuous partner performance feedback, right-to-hire flexibility, and pool analytics.",
-      "icon": "TrendingUp"
     }
   ],
   "metrics": {
-    "cost_reduction": { "value": 50, "label": "%+ cost reduction on staffing and payroll" },
+    "cost_reduction": { "value": 50, "label": "%+ cost reduction on staffing and payroll services" },
     "sla": { "value": 100, "label": "% SLA adherence on compliance & salary disbursements" },
-    "partners": { "value": 400, "label": "+ partners managed globally" }
+    "partners": { "value": 400, "label": "+ partners managed under MSP program" }
   },
   "testimonials": [
     {
-      "name": "Client A",
-      "role": "VP of Talent, Fortune 500 Tech",
-      "quote": "Their platform gave us predictable global hiring and compliance, which was a game-changer for our expansion strategy.",
+      "name": "Enterprise Client A",
+      "role": "VP of Technology, Fortune 500 Company",
+      "quote": "Source One's MSP program and cost optimization strategies delivered exactly what they promised - 50% cost reduction while maintaining quality standards.",
       "photo": null
     },
     {
-      "name": "Client B",
-      "role": "Head of Operations, Global SaaS Co.",
-      "quote": "Source One reduced our staffing costs while improving quality. Their MSP model is incredibly efficient.",
+      "name": "Technology Leader B",
+      "role": "Head of Engineering, Global Tech Firm",
+      "quote": "Their exclusive account team model and AI-powered sourcing capabilities have transformed our hiring process. The Right-to-Hire option gives us perfect flexibility.",
       "photo": null
     },
     {
-      "name": "Client C",
-      "role": "Director of Engineering",
-      "quote": "The quality of candidates and the speed of their process is unmatched. The compliance layer gives us total peace of mind.",
+      "name": "HR Director C",
+      "role": "Director of Human Resources, Leading Enterprise",
+      "quote": "The pool analytics and market intelligence tools help us make informed decisions. Their SC-CSR compliance gives us complete peace of mind.",
       "photo": null
     }
   ],
   "differentiators": [
-    "AI-powered candidate relevance scoring",
-    "Dedicated key account & delivery teams",
-    "Master Supplier Program with ethical compliance",
-    "Right-to-hire flexibility after 3 months",
-    "Scalable global execution with partner performance monitoring"
+    "20-year-old company with over 2000 workforce strength in India",
+    "300+ specialized recruiters supporting customers across all technologies",
+    "Strong capabilities in SAP, Microsoft, Java, Digital, AI & Robotics, Cloud, Security",
+    "In-house development on Java, Machine Learning, Big Data, and automation products",
+    "Managing 400+ partners under robust MSP practice with SC-CSR compliance",
+    "India's top brand in IT contract staffing with proven cost optimization",
+    "Right-to-Hire flexibility with blanket approval after 3 months",
+    "Exclusive dedicated teams for complete program control and management",
+    "Pool analytics tools for authentic market intelligence and sourcing insights"
   ],
   "footer": {
     "links": ["Services", "Case Studies", "About", "Compliance", "Careers"],
